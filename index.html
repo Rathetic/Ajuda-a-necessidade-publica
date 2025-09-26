@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meus Direitos – Acesso rápido à justiça</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+      position: relative;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(255, 255, 255, 0.85);
+      z-index: -1;
+    }
+    header {
+      background: #004aad;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+    nav {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 1rem 0;
+    }
+    nav a {
+      text-decoration: none;
+      background: #004aad;
+      color: #fff;
+      padding: 0.6rem 1rem;
+      border-radius: 6px;
+      font-weight: bold;
+      width: 90%;
+      text-align: center;
+    }
+    main {
+      padding: 1rem;
+      max-width: 600px;
+      margin: auto;
+    }
+    section {
+      margin-bottom: 2rem;
+    }
+    h2 {
+      color: #004aad;
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+    .btn-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    a.botao-link {
+      display: block;
+      text-align: center;
+      padding: 0.8rem;
+      font-size: 1rem;
+      background: #004aad;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    a.botao-link:hover {
+      background: #003080;
+    }
+    input[type="text"] {
+      padding: 0.6rem;
+      width: 100%;
+      margin-top: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    button.buscar {
+      margin-top: 0.5rem;
+      padding: 0.6rem 1rem;
+      background: #004aad;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+    }
+    #resultado-ajuda {
+      margin-top: 1rem;
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Meus Direitos</h1>
+    <p>Informações simples e acesso rápido à justiça</p>
+  </header>
+
+  <nav>
+    <a href="#direitos">Meus Direitos</a>
+    <a href="#acoes">Ações Rápidas</a>
+    <a href="#ajuda">Ajuda Local</a>
+    <a href="#sobre">Sobre</a>
+  </nav>
+
+  <main>
+    <section id="direitos">
+      <h2>Meus Direitos</h2>
+      <p>Escolha um tema para saber mais:</p>
+      <div class="btn-grid">
+        <a href="https://www.gov.br/pt-br/servicos/solicitar-pensao-alimenticia" target="_blank" rel="noopener noreferrer" class="botao-link">Pensão Alimentícia</a>
+        <a href="https://www.gov.br/trabalho-e-emprego" target="_blank" rel="noopener noreferrer" class="botao-link">Direitos Trabalhistas</a>
+        <a href="https://www.gov.br/saude/pt-br" target="_blank" rel="noopener noreferrer" class="botao-link">Direito à Saúde</a>
+        <a href="https://www.gov.br/inss/pt-br" target="_blank" rel="noopener noreferrer" class="botao-link">Benefícios Previdenciários</a>
+        <a href="https://www.gov.br/mec/pt-br" target="_blank" rel="noopener noreferrer" class="botao-link">Direito à Educação</a>
+      </div>
+    </section>
+
+    <section id="acoes">
+      <h2>Ações Rápidas</h2>
+      <p>Acesse serviços públicos diretamente:</p>
+      <div class="btn-grid">
+        <a href="https://delegaciaonline.pcivil.rj.gov.br/" target="_blank" rel="noopener noreferrer" class="botao-link">Delegacia Online</a>
+        <a href="https://www.defensoria.rj.def.br/" target="_blank" rel="noopener noreferrer" class="botao-link">Defensoria Pública</a>
+        <a href="https://www.oab.org.br/" target="_blank" rel="noopener noreferrer" class="botao-link">Encontrar Advogado</a>
+        <a href="https://www.cnj.jus.br/" target="_blank" rel="noopener noreferrer" class="botao-link">Consultar Processos</a>
+        <a href="https://www.policiacivil.rj.gov.br/atendimentoMulher" target="_blank" rel="noopener noreferrer" class="botao-link">Delegacia da Mulher</a>
+        <a href="https://www.gov.br/pt-br" target="_blank" rel="noopener noreferrer" class="botao-link">Outros Serviços</a>
+      </div>
+    </section>
+
+    <section id="ajuda">
+      <h2>Ajuda Local</h2>
+      <p>Encontre serviços na sua cidade:</p>
+      <input type="text" id="busca-local" placeholder="Digite sua cidade ou estado" aria-label="Campo de busca por cidade ou estado" />
+      <button class="buscar" onclick="buscarAjuda()">Buscar</button>
+      <div id="resultado-ajuda"></div>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <p>O projeto <strong>Meus Direitos</strong> é uma iniciativa independente para facilitar o acesso à informação jurídica. Não substitui atendimento oficial da Defensoria Pública ou advogados.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Meus Direitos - Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    async function buscarAjuda() {
+      const input = document.querySelector("#busca-local").value.toLowerCase();
+      const resultado = document.querySelector("#resultado-ajuda");
+
+      try {
+        const res = await fetch("municipios.json");
+        const dados = await res.json();
+
+        const cidades = dados.rj;
+        let encontrados = [];
+
+        for (const cidade in cidades) {
+          if (input.includes(cidade)) {
+            encontrados = cidades[cidade];
+            break;
+          }
+        }
+
+        if (encontrados.length) {
+          resultado.innerHTML = `<ul>${encontrados.map(item => `<li><strong>${item}</strong></li>`).join("")}</ul>`;
+        } else {
+          resultado.innerHTML = `<p>Desculpe, não encontramos resultados para "<strong>${input}</strong>".</p>`;
+        }
+      } catch (error) {
+        resultado.innerHTML = `<p>Erro ao carregar os dados. Tente novamente mais tarde.</p>`;
+        console.error("Erro ao buscar dados:", error);
+      }
+    }
+  </script>
+</body>
+</html>

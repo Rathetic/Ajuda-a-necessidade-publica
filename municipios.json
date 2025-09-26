@@ -1,0 +1,567 @@
+{
+    "rj": {
+        "angra dos reis": [
+            "Defensoria Pública: Rua da Conceição, 244 - Centro",
+            "Delegacia da Mulher: Rua Coronel Carvalho, 146 - Centro",
+            "CRAS: Rua Prefeito João Gregório Galindo, 100 - Parque das Palmeiras",
+            "Hospital Municipal: Rua Japoranga, s/n - Japuíba"
+        ],
+        "aperibé": [
+            "Defensoria Pública: Rua José de Oliveira, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 136ª DP - Santo Antônio de Pádua",
+            "CRAS: Rua Projetada, s/n - Centro",
+            "Hospital Municipal: Rua Francisco de Assis, 100 - Centro"
+        ],
+        "araruama": [
+            "Defensoria Pública: Rua República do Chile, 41 - Centro",
+            "Delegacia da Mulher: Rua República do Chile, 41 - Centro",
+            "CRAS: Rua José de Abreu, 100 - Pontinha",
+            "Hospital Municipal: Rua República do Chile, 41 - Centro"
+        ],
+        "areal": [
+            "Defensoria Pública: Rua Buarque de Macedo, 55 - Centro",
+            "Delegacia da Mulher: Atendimento via 105ª DP - Três Rios",
+            "CRAS: Rua São Sebastião, 200 - Centro",
+            "Hospital Municipal: Rua Buarque de Macedo, 100 - Centro"
+        ],
+        "armação dos búzios": [
+            "Defensoria Pública: Rua das Pedras, 141 - Centro",
+            "Delegacia da Mulher: Atendimento via 127ª DP - Cabo Frio",
+            "CRAS: Rua José Bento Ribeiro Dantas, 1000 - Rasa",
+            "Hospital Municipal: Estrada da Usina Velha, s/n - Centro"
+        ],
+        "arraial do cabo": [
+            "Defensoria Pública: Rua Dom Pedro I, 25 - Centro",
+            "Delegacia da Mulher: Atendimento via 132ª DP - Arraial do Cabo",
+            "CRAS: Rua José Pinto de Macedo, 100 - Praia dos Anjos",
+            "Hospital Municipal: Rua Dom Pedro I, 25 - Centro"
+        ],
+        "barra do piraí": [
+            "Defensoria Pública: Rua Barão do Rio Branco, 95 - Centro",
+            "Delegacia da Mulher: Rua Barão do Rio Branco, 95 - Centro",
+            "CRAS: Rua José Alves, 200 - Santana",
+            "Hospital Municipal: Rua Barão do Rio Branco, 95 - Centro"
+        ],
+        "barra mansa": [
+            "Defensoria Pública: Rua Pinto Ribeiro, 60 - Centro",
+            "Delegacia da Mulher: Rua Pinto Ribeiro, 60 - Centro",
+            "CRAS: Rua José Hipólito, 100 - Vista Alegre",
+            "Hospital Municipal: Rua Pinto Ribeiro, 60 - Centro"
+        ],
+        "belford roxo": [
+            "Defensoria Pública: Avenida Floripes Rocha, 333 - Centro",
+            "Delegacia da Mulher: Rua Adélia Sarruf, 100 - Centro",
+            "CRAS: Rua das Rosas, 45 - Parque São José",
+            "Hospital Municipal: Av. Benjamin Pinto Dias, 1000 - Centro"
+        ],
+        "bom jardim": [
+            "Defensoria Pública: Rua João Evangelista, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 158ª DP - Bom Jardim",
+            "CRAS: Rua Francisco José, 100 - Banquete",
+            "Hospital Municipal: Rua João Evangelista, 45 - Centro"
+        ],
+        "bom jesus do itabapoana": [
+            "Defensoria Pública: Rua Coronel José Teixeira, 55 - Centro",
+            "Delegacia da Mulher: Atendimento via 143ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Pimentel",
+            "Hospital Municipal: Rua Buarque de Nazareth, 100 - Centro"
+        ],
+        "cabo frio": [
+            "Defensoria Pública: Rua Major Belegard, 395 - Centro",
+            "Delegacia da Mulher: Rua Jorge Veiga, 100 - Jardim Esperança",
+            "CRAS: Rua Inglaterra, 100 - Jardim Caiçara",
+            "Hospital Municipal Otime Cardoso dos Santos: Rua Expedicionários da Pátria, s/n - Jardim Esperança"
+        ],
+        "cachoeiras de macacu": [
+            "Defensoria Pública: Rua Manoel Ferreira, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 159ª DP - Centro",
+            "CRAS: Rua José de Alencar, 100 - Papucaia",
+            "Hospital Municipal: Rua Manoel Ferreira, 100 - Centro"
+        ],
+        "cambuci": [
+            "Defensoria Pública: Rua José Alves de Barros, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 142ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Centro",
+            "Hospital Municipal: Rua José Alves de Barros, 100 - Centro"
+        ],
+        "campos dos goytacazes": [
+            "Defensoria Pública: Rua Barão de Miracema, 246 - Centro",
+            "Delegacia da Mulher: Rua Barão de Miracema, 246 - Centro",
+            "CRAS: Rua Tenente Coronel Cardoso, 90 - Parque Leopoldina",
+            "Hospital Ferreira Machado: Av. Arthur Bernardes, 1000 - Parque Rosário"
+        ],
+        "cantagalo": [
+            "Defensoria Pública: Rua Getúlio Vargas, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 153ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - São José",
+            "Hospital Municipal: Rua Getúlio Vargas, 100 - Centro"
+        ],
+        "carapebus": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 130ª DP - Quissamã",
+            "CRAS: Rua Projetada, s/n - Centro",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "cardoso moreira": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 148ª DP - Italva",
+            "CRAS: Rua Projetada, s/n - Centro",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "carmo": [
+            "Defensoria Pública: Rua Manoel Duarte, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 112ª DP - Carmo",
+            "CRAS: Rua Projetada, s/n - Centro",
+            "Hospital Municipal: Rua Manoel Duarte, 100 - Centro"
+        ],
+        "casimiro de abreu": [
+            "Defensoria Pública: Rua Padre Anchieta, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 121ª DP - Centro",
+            "CRAS: Rua José de Alencar, 100 - Barra de São João",
+            "Hospital Municipal Ângela Maria Simões Menezes: Rua Padre Anchieta, 100 - Centro"
+        ],
+        "comendador levy gasparian": [
+            "Defensoria Pública: Rua Vereador José da Silva, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 96ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Fonseca Almeida",
+            "Hospital Municipal: Rua Vereador José da Silva, 100 - Centro"
+        ],
+        "conceição de macabu": [
+            "Defensoria Pública: Rua Dr. João Batista, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 122ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Bairro Rola Moça",
+            "Hospital Municipal Ana Moreira: Rua Dr. João Batista, 100 - Centro"
+        ],
+        "cordeiro": [
+            "Defensoria Pública: Rua José de Alencar, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 154ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Manancial",
+            "Hospital Municipal: Rua José de Alencar, 100 - Centro"
+        ],
+        "duas barras": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 152ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Centro",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "duque de caxias": [
+            "Defensoria Pública: Rua General Dionísio, 764 - 25 de Agosto",
+            "Delegacia da Mulher: Rua General Câmara, 100 - Centro",
+            "CRAS: Rua José de Alencar, 88 - Jardim Primavera",
+            "Hospital Moacyr do Carmo: Rod. Washington Luiz, km 139"
+        ],
+        "engenheiro paulo de frontin": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 95ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Sacra Família",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "guapimirim": [
+            "Defensoria Pública: Rua Professor Rocha Faria, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 67ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Bananal",
+            "Hospital Municipal: Rua Professor Rocha Faria, 100 - Centro"
+        ],
+        "iguaba grande": [
+            "Defensoria Pública: Rua Capitão Jorge Ribeiro, 39 - Centro",
+            "Delegacia da Mulher: Atendimento via 129ª DP - Centro",
+            "CRAS: Rua das Margaridas, 100 - Vila Nova",
+            "Hospital Municipal: Rua Capitão Jorge Ribeiro, 100 - Centro"
+        ],
+        "itaboraí": [
+            "Defensoria Pública: Rua Dr. Mesquita, 45 - Centro",
+            "Delegacia da Mulher: Rua Dr. Mesquita, 45 - Centro",
+            "CRAS: Rua José de Alencar, 100 - Manilha",
+            "Hospital Municipal Desembargador Leal Junior: Rua Dr. Mesquita, 100 - Centro"
+        ],
+        "itaguaí": [
+            "Defensoria Pública: Rua General Bocaiúva, 45 - Centro",
+            "Delegacia da Mulher: Rua General Bocaiúva, 45 - Centro",
+            "CRAS: Rua Projetada, s/n - Jardim América",
+            "Hospital Municipal São Francisco Xavier: Rua General Bocaiúva, 100 - Centro"
+        ],
+        "itatiaia": [
+            "Defensoria Pública: Rua Wanderbilt Duarte de Barros, 70 - Centro",
+            "Delegacia da Mulher: Atendimento via 99ª DP - Itatiaia",
+            "CRAS: Rua Projetada, s/n - Vila Flórida",
+            "Hospital Municipal Dr. Manoel Martins de Barros: Rua Wanderbilt Duarte de Barros, 70 - Centro"
+        ],
+        "japeri": [
+            "Defensoria Pública: Rua Rosendo Duarte, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 63ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Nova Belém",
+            "Hospital Municipal: Rua Rosendo Duarte, 100 - Centro"
+        ],
+        "laje do muriaé": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 138ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Boa Vista",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "macaé": [
+            "Defensoria Pública: Rua Teixeira de Gouveia, 633 - Centro",
+            "Delegacia da Mulher: Rua Marechal Floriano, 100 - Centro",
+            "CRAS: Rua Francisco Portela, 200 - Novo Cavaleiros",
+            "Hospital Público Municipal: Rua Tenente Rui Lopes, 100 - Centro"
+        ],
+        "macuco": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 154ª DP - Cordeiro",
+            "CRAS: Rua Projetada, s/n - Centro",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "magé": [
+            "Defensoria Pública: Rua Coronel João Valério, 45 - Centro",
+            "Delegacia da Mulher: Rua Coronel João Valério, 45 - Centro",
+            "CRAS: Rua Projetada, s/n - Piabetá",
+            "Hospital Municipal de Magé: Rua Coronel João Valério, 100 - Centro"
+        ],
+        "mangaratiba": [
+            "Defensoria Pública: Rua Funchal, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 165ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Itacuruçá",
+            "Hospital Municipal Victor de Souza Breves: Rua Funchal, 100 - Centro"
+        ],
+        "maricá": [
+            "Defensoria Pública: Rua Domício da Gama, 391 - Centro",
+            "Delegacia da Mulher: Rua Domício da Gama, 391 - Centro",
+            "CRAS: Rua Projetada, s/n - Inoã",
+            "Hospital Municipal Dr. Ernesto Che Guevara: Rodovia Amaral Peixoto, km 22 - São José do Imbassaí"
+        ],
+        "mendes": [
+            "Defensoria Pública: Rua Capitão Francisco Cabral, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 96ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Independência",
+            "Hospital Municipal: Rua Capitão Francisco Cabral, 100 - Centro"
+        ],
+        "mesquita": [
+            "Defensoria Pública: Rua Arthur de Oliveira Vecchi, 120 - Centro",
+            "Delegacia da Mulher: Rua Arthur de Oliveira Vecchi, 120 - Centro",
+            "CRAS: Rua Projetada, s/n - Rocha Sobrinho",
+            "Hospital Municipal: Rua Arthur de Oliveira Vecchi, 100 - Centro"
+        ],
+        "miguel pereira": [
+            "Defensoria Pública: Rua Dr. Manoel Duarte, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 96ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Vera Cruz",
+            "Hospital Municipal Luiz Gonzaga: Rua Dr. Manoel Duarte, 100 - Centro"
+        ],
+        "miracema": [
+            "Defensoria Pública: Rua Marechal Floriano, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 137ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Vila José de Carvalho",
+            "Hospital Municipal: Rua Marechal Floriano, 100 - Centro"
+        ],
+        "natividade": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 139ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Nossa Senhora",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "nilópolis": [
+            "Defensoria Pública: Rua João Pessoa, 100 - Centro",
+            "Delegacia da Mulher: Rua João Pessoa, 100 - Centro",
+            "CRAS: Rua Projetada, s/n - Olinda",
+            "Hospital Municipal Juscelino Kubitschek: Rua João Pessoa, 100 - Centro"
+        ],
+        "niterói": [
+            "Defensoria Pública: Rua Presidente Backer, 215 - Icaraí",
+            "Delegacia da Mulher: Rua Gavião Peixoto, 100 - Icaraí",
+            "CRAS: Rua São João, 60 - Centro",
+            "Hospital Carlos Tortelly: Rua Noronha Torrezão, 73 - Santa Rosa"
+        ],
+        "nova friburgo": [
+            "Defensoria Pública: Rua Monsenhor José Antonio Teixeira, 45 - Centro",
+            "Delegacia da Mulher: Rua Monsenhor José Antonio Teixeira, 45 - Centro",
+            "CRAS: Rua Projetada, s/n - Olaria",
+            "Hospital Municipal Raul Sertã: Av. Presidente Costa e Silva, 100 - Centro"
+        ],
+        "paty do alferes": [
+            "Defensoria Pública: Rua Sebastião Lacerda, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 96ª DP - Miguel Pereira",
+            "CRAS: Rua Projetada, s/n - Arcozelo",
+            "Hospital Municipal Augusto Damião: Rua Sebastião Lacerda, 100 - Centro"
+        ],
+        "petropolis": [
+            "Defensoria Pública: Rua do Imperador, 100 - Centro",
+            "Delegacia da Mulher: Rua Teresa, 250 - Alto da Serra",
+            "CRAS: Rua Ipiranga, 80 - Retiro",
+            "Hospital Municipal Nelson de Sá Earp: Rua Dr. Sá Earp, 309 - Centro"
+        ],
+        "pinheiral": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 101ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Parque Maíra",
+            "Hospital Municipal Aurelino Barbosa: Rua Projetada, 100 - Centro"
+        ],
+        "piraí": [
+            "Defensoria Pública: Rua Barão do Piraí, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 94ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Jaqueira",
+            "Hospital Municipal Flávio Leal: Rua Barão do Piraí, 100 - Centro"
+        ],
+        "porciúncula": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 139ª DP - Natividade",
+            "CRAS: Rua Projetada, s/n - Santa Clara",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "porto real": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 100ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Jardim das Acácias",
+            "Hospital Municipal São Francisco de Assis: Rua Projetada, 100 - Centro"
+        ],
+        "quatis": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 100ª DP - Porto Real",
+            "CRAS: Rua Projetada, s/n - Jardim Independência",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "queimados": [
+            "Defensoria Pública: Rua Eloi Teixeira, 45 - Centro",
+            "Delegacia da Mulher: Rua Eloi Teixeira, 45 - Centro",
+            "CRAS: Rua Projetada, s/n - Vila Camorim",
+            "Hospital Municipal: Rua Eloi Teixeira, 100 - Centro"
+        ],
+        "quissamã": [
+            "Defensoria Pública: Rua Conde de Araruama, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 130ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Santa Catarina",
+            "Hospital Municipal Mariana Maria de Jesus: Rua Conde de Araruama, 100 - Centro"
+        ],
+        "resende": [
+            "Defensoria Pública: Rua Gulhot Rodrigues, 145 - Centro",
+            "Delegacia da Mulher: Rua Luiz Calil, 100 - Jardim Jalisco",
+            "CRAS: Rua das Palmeiras, 55 - Paraíso",
+            "Hospital de Emergência: Rua Luiz Calil, 100 - Jardim Jalisco"
+        ],
+        "rio bonito": [
+            "Defensoria Pública: Rua Desembargador Lima Castro, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 119ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Parque Andrea",
+            "Hospital Municipal Darcy Vargas: Rua Desembargador Lima Castro, 100 - Centro"
+        ],
+        "rio claro": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 148ª DP - Italva",
+            "CRAS: Rua Projetada, s/n - Lídice",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "rio das flores": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 96ª DP - Miguel Pereira",
+            "CRAS: Rua Projetada, s/n - Santa Rosa",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "rio das ostras": [
+            "Defensoria Pública: Rua Araruama, 100 - Jardim Mariléa",
+            "Delegacia da Mulher: Rua Araruama, 100 - Jardim Mariléa",
+            "CRAS: Rua Projetada, s/n - Nova Esperança",
+            "Hospital Municipal: Rua Araruama, 100 - Jardim Mariléa"
+        ],
+        "rio de janeiro": [
+            "Defensoria Pública: Rua São José, 35 - 13º andar, Centro",
+            "Delegacia da Mulher: Rua do Lavradio, 155 - Centro",
+            "CRAS: Rua da Relação, 42 - Centro",
+            "Hospital Municipal Souza Aguiar: Praça da República, 111 - Centro"
+        ],
+        "santa maria madalena": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 158ª DP - Bom Jardim",
+            "CRAS: Rua Projetada, s/n - Triunfo",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "santo antônio de pádua": [
+            "Defensoria Pública: Rua Coronel João de Deus, 45 - Centro",
+            "Delegacia da Mulher: Rua Coronel João de Deus, 45 - Centro",
+            "CRAS: Rua Projetada, s/n - São Luiz",
+            "Hospital Municipal Hélio Montezano: Rua Coronel João de Deus, 100 - Centro"
+        ],
+        "são fidelis": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 141ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Pureza",
+            "Hospital Armando Vidal: Rua Projetada, 100 - Centro"
+        ],
+        "são francisco de itabapoana": [
+            "Defensoria Pública: Rua Joaquim da Mota Sobrinho, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 147ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Praça João Pessoa",
+            "Hospital Municipal Manoel Carola: Rua Joaquim da Mota Sobrinho, 100 - Centro"
+        ],
+        "são gonçalo": [
+            "Defensoria Pública: Rua Osório Costa, s/n - Colubandê",
+            "Delegacia da Mulher: Rua Dr. Nilo Peçanha, 134 - Centro",
+            "CRAS: Rua João de Abreu, 45 - Alcântara",
+            "Hospital Estadual Alberto Torres: Rua Eugênio Pacheco, 100 - Colubandê"
+        ],
+        "são joão da barra": [
+            "Defensoria Pública: Rua Barão de Barcelos, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 145ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Grussaí",
+            "Hospital Municipal: Rua Barão de Barcelos, 100 - Centro"
+        ],
+        "são joão de meriti": [
+            "Defensoria Pública: Rua da Matriz, 50 - Centro",
+            "Delegacia da Mulher: Rua Comendador Teles, 300 - Centro",
+            "CRAS: Rua da Paz, 40 - Jardim Meriti",
+            "Hospital Municipal Abdon Gonçalves: Rua da Matriz, 100 - Centro"
+        ],
+        "são josé de ubá": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 143ª DP - Bom Jesus do Itabapoana",
+            "CRAS: Rua Projetada, s/n - Ubá Pequeno",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "são josé do vale do rio preto": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 104ª DP - Petrópolis",
+            "CRAS: Rua Projetada, s/n - Posse",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "são pedro da aldeia": [
+            "Defensoria Pública: Rua Agenor Beltrão, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 125ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - São João",
+            "Hospital Municipal: Rua Agenor Beltrão, 100 - Centro"
+        ],
+        "são sebastião do alto": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 154ª DP - Cordeiro",
+            "CRAS: Rua Projetada, s/n - Serrinha",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "sapucaia": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 109ª DP - Três Rios",
+            "CRAS: Rua Projetada, s/n - Anta",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "saquarema": [
+            "Defensoria Pública: Rua Cel. João de Souza, 45 - Centro",
+            "Delegacia da Mulher: Rua Cel. João de Souza, 45 - Centro",
+            "CRAS: Rua Projetada, s/n - Bacaxá",
+            "Hospital Municipal Nossa Senhora de Nazareth: Rua Cel. João de Souza, 100 - Centro"
+        ],
+        "seropédica": [
+            "Defensoria Pública: Rua Rita Batista, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 48ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Jardim Maracanã",
+            "Hospital Municipal: Rua Rita Batista, 100 - Centro"
+        ],
+        "silva jardim": [
+            "Defensoria Pública: Rua Luiz Gomes, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 120ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Boqueirão",
+            "Hospital Municipal: Rua Luiz Gomes, 100 - Centro"
+        ],
+        "sumidouro": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 111ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - São Francisco",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "tanguá": [
+            "Defensoria Pública: Rua Dr. Elias, 45 - Centro",
+            "Delegacia da Mulher: Atendimento via 70ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Bandeirantes",
+            "Hospital Municipal: Rua Dr. Elias, 100 - Centro"
+        ],
+        "teresópolis": [
+            "Defensoria Pública: Rua Carmela Dutra, 100 - Várzea",
+            "Delegacia da Mulher: Rua Carmela Dutra, 100 - Várzea",
+            "CRAS: Rua Tenente Luiz Meirelles, 1000 - São Pedro",
+            "Hospital das Clínicas de Teresópolis: Av. Delfim Moreira, 100 - Alto"
+        ],
+        "trajano de moraes": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 157ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Sodrelândia",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "três rios": [
+            "Defensoria Pública: Rua Duque de Caxias, 45 - Centro",
+            "Delegacia da Mulher: Rua Duque de Caxias, 45 - Centro",
+            "CRAS: Rua Projetada, s/n - Vila Isabel",
+            "Hospital Nossa Senhora da Conceição: Rua Duque de Caxias, 100 - Centro"
+        ],
+        "valença": [
+            "Defensoria Pública: Rua Barão de Juparanã, 45 - Centro",
+            "Delegacia da Mulher: Rua Barão de Juparanã, 45 - Centro",
+            "CRAS: Rua Projetada, s/n - Aparecida",
+            "Hospital Escola Luiz Gioseffi Jannuzzi: Rua Barão de Juparanã, 100 - Centro"
+        ],
+        "varre-sai": [
+            "Defensoria Pública: Rua Projetada, 100 - Centro",
+            "Delegacia da Mulher: Atendimento via 140ª DP - Centro",
+            "CRAS: Rua Projetada, s/n - Santa Lúcia",
+            "Hospital Municipal: Rua Projetada, 100 - Centro"
+        ],
+        "vassouras": [
+            "Defensoria Pública: Praça Eufrásia T. Leite - Centro",
+            "Delegacia da Mulher: Rua Francisco Ibrahim, 240 - Centro",
+            "CRAS: Rua Pires Branco, nº 150 - Centro",
+            "Hospital Universitário: Av. Expedicionário Oswaldo de Almeida Ramos"
+        ],
+        "volta redonda": [
+            "Defensoria Pública: Rua Newton Fontoura, 323 - Aterrado",
+            "Delegacia da Mulher: Av. Amaral Peixoto, 91 - Centro",
+            "CRAS: Rua Luiz Alves Pereira, 115 - Vila Santa Cecília",
+            "Hospital São João Batista: Rua 21 - Vila Santa Cecília"
+        ]
+    },
+    "sp": {
+        "são paulo": [
+            "Defensoria Pública: Rua Boa Vista, 150",
+            "Delegacia da Mulher: Rua Brigadeiro Tobias, 527",
+            "CRAS: Rua da Consolação, 604",
+            "Hospital das Clínicas: Av. Dr. Enéas Carvalho de Aguiar, 255"
+        ],
+        "guarulhos": [
+            "Defensoria Pública: Av. Tiradentes, 1000",
+            "Delegacia da Mulher: Rua Tapajós, 300",
+            "CRAS: Rua João Gonçalves, 150"
+        ],
+        "campinas": [
+            "Defensoria Pública: Av. Francisco Glicério, 1901",
+            "Delegacia da Mulher: Rua José Paulino, 1000",
+            "CRAS: Rua Barão de Jaguara, 123"
+        ],
+        "são bernardo do campo": [
+            "Defensoria Pública: Rua Marechal Deodoro, 200",
+            "Delegacia da Mulher: Rua Jurubatuba, 300",
+            "CRAS: Rua dos Vianas, 90"
+        ],
+        "santo andré": [
+            "Defensoria Pública: Rua Xavier de Toledo, 150",
+            "Delegacia da Mulher: Rua das Figueiras, 400",
+            "CRAS: Rua Catequese, 80"
+        ],
+        "osasco": [
+            "Defensoria Pública: Av. dos Autonomistas, 1400",
+            "Delegacia da Mulher: Rua Antônio Agú, 500",
+            "CRAS: Rua da Saudade, 60"
+        ],
+        "sorocaba": [
+            "Defensoria Pública: Rua São Bento, 300",
+            "Delegacia da Mulher: Av. General Carneiro, 1000",
+            "CRAS: Rua da Penha, 200"
+        ],
+        "ribeirão preto": [
+            "Defensoria Pública: Rua Cerqueira César, 100",
+            "Delegacia da Mulher: Av. Independência, 1200",
+            "CRAS: Rua São Sebastião, 90"
+        ],
+        "são josé dos campos": [
+            "Defensoria Pública: Av. São João, 500",
+            "Delegacia da Mulher: Rua Paraibuna, 300",
+            "CRAS: Rua Humaitá, 70"
+        ],
+        "são josé do rio preto": [
+            "Defensoria Pública: Rua Voluntários de São Paulo, 400",
+            "Delegacia da Mulher: Rua Independência, 250",
+            "CRAS: Rua Bernardino de Campos, 80"
+        ]
+    }
+}
